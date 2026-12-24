@@ -52,7 +52,11 @@ public class TrailerService {
     }
 
     public PolicyResult tryTransition(TrailerProject p, StageCode to,
-                                      String role, Set<String> allowedRoles) {
-        return stateMachine.transition(p, to, role, allowedRoles);
+                                      String actorId, String actorRole, String comment) {
+        return stateMachine.transition(p, to, actorId, actorRole, comment);
+    }
+
+    public List<StageTransition> transitionHistory(String projectId) {
+        return stateMachine.history(projectId);
     }
 }

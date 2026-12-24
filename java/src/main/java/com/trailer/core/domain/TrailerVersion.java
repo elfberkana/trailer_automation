@@ -12,6 +12,7 @@ public class TrailerVersion extends Entity {
     private final String kind;           // DRAFT | FINAL
     private final String uri;
     private final Map<String, Object> specs; // width,height,fps,codec,bitrate,duration,file_size
+    private final List<String> assetIds = new ArrayList<>();
     private Instant approvedAt;
 
     public TrailerVersion(String projectId, String kind, String uri, Map<String, Object> specs) {
@@ -29,6 +30,15 @@ public class TrailerVersion extends Entity {
         return Collections.unmodifiableMap(specs);
     }
     public Instant getApprovedAt() { return approvedAt; }
+    public List<String> getAssetIds() {
+        return Collections.unmodifiableList(assetIds);
+    }
+
+    public void setAssetIds(List<String> ids) {
+        this.assetIds.clear();
+        if (ids != null) this.assetIds.addAll(ids);
+    }
+
     public boolean isFinal() { return "FINAL".equals(kind); }
 
     public void approve() {

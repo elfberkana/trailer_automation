@@ -1,7 +1,7 @@
 package com.trailer.core.state;
 
 import com.trailer.core.domain.*;
-import com.trailer.core.policy.DefaultQualityGatePolicy;
+//import com.trailer.core.policy.DefaultQualityGatePolicy;
 import com.trailer.core.policy.GateResult;
 import com.trailer.core.policy.QualityGatePolicy;
 
