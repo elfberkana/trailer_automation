@@ -1,3 +1,5 @@
+package com.trailer.core.policy;
+
 public record PolicyResult(boolean allowed, List<String> reasons) {
     public static PolicyResult ok() { return new PolicyResult(true, List.of()); }
     public static PolicyResult blocked(String reason) { return new PolicyResult(false, List.of(reason)); }

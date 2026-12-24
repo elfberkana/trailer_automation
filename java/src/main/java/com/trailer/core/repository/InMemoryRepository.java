@@ -1,3 +1,5 @@
+package com.trailer.core.repository;
+
 public class InMemoryRepository<T extends Entity> implements Repository<T> {
     private final Map<String, T> store = new ConcurrentHashMap<>();
     @Override public void save(T e) { store.put(e.getId(), e); }

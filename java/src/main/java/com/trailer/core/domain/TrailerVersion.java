@@ -1,5 +1,12 @@
 // Версия трейлера
 
+package com.trailer.core.domain;
+
+import java.time.Instant;
+import java.util.Collections;
+import java.util.HashMap;
+import java.util.Map;
+
 public class TrailerVersion extends Entity {
     private final String projectId;
     private final String kind;           // DRAFT | FINAL
@@ -12,11 +19,19 @@ public class TrailerVersion extends Entity {
         this.projectId = projectId;
         this.kind = kind;
         this.uri = uri;
-        this.specs = specs;
+        this.specs = new HashMap<>(specs);
     }
 
-    public boolean isFinal() { return "FINAL".equals(kind); }
-    public Map<String, Object> getSpecs() { return specs; }
     public String getProjectId() { return projectId; }
-    public void approve() { this.approvedAt = Instant.now(); }
+    public String getKind() { return kind; }
+    public String getUri() { return uri; }
+    public Map<String, Object> getSpecs() {
+        return Collections.unmodifiableMap(specs);
+    }
+    public Instant getApprovedAt() { return approvedAt; }
+    public boolean isFinal() { return "FINAL".equals(kind); }
+
+    public void approve() {
+        this.approvedAt = Instant.now();
+    }
 }

@@ -1,5 +1,7 @@
 // Критерий качества
 
+package com.trailer.core.domain;
+
 public class QualityCriterion extends Entity {
     private final StageCode stageCode;
     private final String name;
@@ -18,5 +20,11 @@ public class QualityCriterion extends Entity {
         this.weight = weight;
         this.mandatory = mandatory;
     }
-    // геттеры
+
+    public StageCode getStageCode() { return stageCode; }
+    public String getName() { return name; }
+    public String getMetric() { return metric; }
+    public double getThreshold() { return threshold; }
+    public double getWeight() { return weight; }
+    public boolean isMandatory() { return mandatory; }
 }

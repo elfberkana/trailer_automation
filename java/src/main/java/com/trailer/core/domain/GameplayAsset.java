@@ -1,3 +1,5 @@
+package com.trailer.core.domain;
+
 public class GameplayAsset extends Asset {
     private final String buildVersion;
     public GameplayAsset(String packageId, String uri, Map<String,Object> md,

@@ -1,3 +1,5 @@
+package com.trailer.core.domain;
+
 public class SfxAsset extends Asset {
     private final int sampleRate;
     public SfxAsset(String packageId, String uri, Map<String,Object> md,

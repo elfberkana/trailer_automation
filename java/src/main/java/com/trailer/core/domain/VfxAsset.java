@@ -1,3 +1,5 @@
+package com.trailer.core.domain;
+
 public class VfxAsset extends Asset {
     private final String renderProfile;
     public VfxAsset(String packageId, String uri, Map<String,Object> md,

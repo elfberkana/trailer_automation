@@ -31,4 +31,7 @@ public abstract class Asset extends Entity {
     public String getUri() { return uri; }
     public Instant getEmbargoUntil() { return embargoUntil; }
     public String getLicenseStatus() { return licenseStatus; }
+    public java.util.Map<String, Object> getMetadata() {
+        return java.util.Collections.unmodifiableMap(metadata);
+    }
 }
