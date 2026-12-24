@@ -1,0 +1,8 @@
+com/trailer/core/policy/DefaultPlatformSpecPolicyTest.class
+com/trailer/core/state/StageHandlersTest.class
+com/trailer/core/policy/DefaultEmbargoPolicyTest.class
+com/trailer/core/policy/DefaultQualityGatePolicyTest.class
+com/trailer/core/domain/AssetTest.class
+com/trailer/core/domain/TrailerProjectTest.class
+com/trailer/core/state/StageStateMachineTest.class
+com/trailer/core/domain/ContentRestrictionTest.class

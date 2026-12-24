@@ -5,6 +5,8 @@ package com.trailer.core.service;
 import com.trailer.core.domain.*;
 import com.trailer.core.policy.*;
 import com.trailer.core.state.StageStateMachine;
+import com.trailer.core.state.StageTransition;
+
 import java.util.*;
 
 public class TrailerService {

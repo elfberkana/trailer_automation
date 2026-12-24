@@ -1,5 +1,8 @@
 package com.trailer.core.domain;
 
+import java.time.Instant;
+import java.util.Map;
+
 public class SfxAsset extends Asset {
     private final int sampleRate;
     public SfxAsset(String packageId, String uri, Map<String,Object> md,

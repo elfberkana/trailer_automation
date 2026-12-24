@@ -1,5 +1,9 @@
 package com.trailer.core.policy;
 
+import com.trailer.core.domain.TrailerVersion;
+
+import java.util.Map;
+
 public class DefaultMetricResolver implements MetricResolver {
     @Override
     public double resolve(String metric, TrailerVersion v) {

@@ -1,5 +1,8 @@
 package com.trailer.core.domain;
 
+import java.time.Instant;
+import java.util.Map;
+
 public class VfxAsset extends Asset {
     private final String renderProfile;
     public VfxAsset(String packageId, String uri, Map<String,Object> md,

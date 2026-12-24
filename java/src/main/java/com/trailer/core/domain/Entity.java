@@ -17,7 +17,3 @@ public abstract class Entity {
     public String getId() { return id; }
     public Instant getCreatedAt() { return createdAt; }
 }
-
-public abstract class ValueObject {
-    // equals/hashCode по полям — реализуется в наследниках
-}

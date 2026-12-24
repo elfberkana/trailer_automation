@@ -1,5 +1,8 @@
 package com.trailer.core.domain;
 
+import java.time.Instant;
+import java.util.Map;
+
 public class GameplayAsset extends Asset {
     private final String buildVersion;
     public GameplayAsset(String packageId, String uri, Map<String,Object> md,

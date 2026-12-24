@@ -1,0 +1,8 @@
+/mnt/c/Users/Olenika/Documents/GitHub/trailer_automation/java/src/test/java/com/trailer/core/domain/AssetTest.java
+/mnt/c/Users/Olenika/Documents/GitHub/trailer_automation/java/src/test/java/com/trailer/core/domain/ContentRestrictionTest.java
+/mnt/c/Users/Olenika/Documents/GitHub/trailer_automation/java/src/test/java/com/trailer/core/domain/TrailerProjectTest.java
+/mnt/c/Users/Olenika/Documents/GitHub/trailer_automation/java/src/test/java/com/trailer/core/policy/DefaultEmbargoPolicyTest.java
+/mnt/c/Users/Olenika/Documents/GitHub/trailer_automation/java/src/test/java/com/trailer/core/policy/DefaultPlatformSpecPolicyTest.java
+/mnt/c/Users/Olenika/Documents/GitHub/trailer_automation/java/src/test/java/com/trailer/core/policy/DefaultQualityGatePolicyTest.java
+/mnt/c/Users/Olenika/Documents/GitHub/trailer_automation/java/src/test/java/com/trailer/core/state/StageHandlersTest.java
+/mnt/c/Users/Olenika/Documents/GitHub/trailer_automation/java/src/test/java/com/trailer/core/state/StageStateMachineTest.java

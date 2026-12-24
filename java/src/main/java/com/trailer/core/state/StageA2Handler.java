@@ -21,9 +21,9 @@ public class StageA2Handler implements StageHandler {
         if (project.getScenarios().isEmpty()) {
             errors.add("Scenario is required before A2");
         }
-        if (project.getPackages().isEmpty()) {
-            errors.add("Asset package is required before A2");
-        }
+        //if (project.getPackages().isEmpty()) {
+        //    errors.add("Asset package is required before A2");
+        //}
         return errors;
     }
 
