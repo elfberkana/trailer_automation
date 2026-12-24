@@ -1,0 +1,1 @@
+public interface EmbargoPolicy extends Policy<EmbargoContext> {}

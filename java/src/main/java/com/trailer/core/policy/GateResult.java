@@ -1,0 +1,1 @@
+public record GateResult(boolean passed, double weightedScore, List<QualityCheckResult> results) {}
