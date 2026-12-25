@@ -217,8 +217,9 @@ public class Main {
 
     private static void step(StageStateMachine sm, TrailerProject project,
                              StageCode to, String actorId, String actorRole) {
+        StageCode from = project.getCurrentStage();
         PolicyResult r = sm.transition(project, to, actorId, actorRole, "demo");
-        System.out.println("  " + project.getCurrentStage() + " -> " + to
+        System.out.println("  " + from + " -> " + to
                 + " allowed=" + r.allowed() + " reasons=" + r.reasons());
         if (!r.allowed()) {
             throw new IllegalStateException(
