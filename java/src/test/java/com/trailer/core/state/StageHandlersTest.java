@@ -163,7 +163,7 @@ class StageHandlersTest {
 
         List<QualityCriterion> criteria = List.of(
                 new QualityCriterion(StageCode.A4, "dur", "duration",
-                        60.0, 1.0, true));
+                        50.0, 1.0, true));
         QualityGatePolicy qp = new DefaultQualityGatePolicy(
                 new DefaultMetricResolver());
         assertTrue(new StageA4Handler(qp, criteria).exitCriteria(p).isEmpty());

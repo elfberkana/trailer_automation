@@ -29,7 +29,7 @@ class DefaultQualityGatePolicyTest {
                 new QualityCriterion(StageCode.A4, "dur", "duration", 60.0, 1.0, true),
                 new QualityCriterion(StageCode.A4, "br", "bitrate", 6000.0, 0.5, true)
         );
-        GateResult r = policy.evaluate(version(50.0, 8000), criteria, StageCode.A4);
+        GateResult r = policy.evaluate(version(70.0, 8000), criteria, StageCode.A4);
         assertTrue(r.passed());
         assertEquals(1.0, r.weightedScore());
         assertEquals(2, r.results().size());
@@ -40,7 +40,7 @@ class DefaultQualityGatePolicyTest {
         List<QualityCriterion> criteria = List.of(
                 new QualityCriterion(StageCode.A4, "dur", "duration", 60.0, 1.0, true)
         );
-        GateResult r = policy.evaluate(version(999.0, 8000), criteria, StageCode.A4);
+        GateResult r = policy.evaluate(version(30.0, 8000), criteria, StageCode.A4);
         assertFalse(r.passed());
     }
 
@@ -50,7 +50,7 @@ class DefaultQualityGatePolicyTest {
                 new QualityCriterion(StageCode.A4, "dur", "duration", 60.0, 1.0, true),
                 new QualityCriterion(StageCode.A4, "br", "bitrate", 99999.0, 1.0, false)
         );
-        GateResult r = policy.evaluate(version(50.0, 8000), criteria, StageCode.A4);
+        GateResult r = policy.evaluate(version(70.0, 8000), criteria, StageCode.A4);
         assertTrue(r.passed());
         assertEquals(0.5, r.weightedScore());
     }

@@ -21,7 +21,7 @@ public class DefaultQualityGatePolicy implements QualityGatePolicy {
         boolean mandatoryFailed = false;
 
         for (QualityCriterion c : criteria) {
-            if (c.getStageCode() != stage) continue;
+            if (c.getStageCode() != stage) continue;   // ключевая строка
             double value = resolver.resolve(c.getMetric(), version);
             boolean passed = value >= c.getThreshold();
             results.add(new QualityCheckResult(
@@ -34,6 +34,8 @@ public class DefaultQualityGatePolicy implements QualityGatePolicy {
             }
         }
         double score = totalW > 0 ? weighted / totalW : 0;
-        return new GateResult(!mandatoryFailed, Math.round(score * 10000.0) / 10000.0, results);
+
+        return new GateResult(!mandatoryFailed,
+                Math.round(score * 10000.0) / 10000.0, results);
     }
 }

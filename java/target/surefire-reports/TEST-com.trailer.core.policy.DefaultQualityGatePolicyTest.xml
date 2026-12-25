@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.trailer.core.policy.DefaultQualityGatePolicyTest" time="0.24" tests="5" errors="0" skipped="0" failures="3">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.trailer.core.policy.DefaultQualityGatePolicyTest" time="0.17" tests="5" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="17"/>
     <property name="sun.jnu.encoding" value="UTF-8"/>
@@ -12,7 +12,7 @@
     <property name="java.vm.specification.version" value="17"/>
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="sun.boot.library.path" value="/usr/lib/jvm/java-17-openjdk-amd64/lib"/>
-    <property name="sun.java.command" value="/mnt/c/Users/Olenika/Documents/GitHub/trailer_automation/java/target/surefire/surefirebooter-20261225015014087_3.jar /mnt/c/Users/Olenika/Documents/GitHub/trailer_automation/java/target/surefire 2026-12-25T01-50-13_686-jvmRun1 surefire-20261225015014087_1tmp surefire_0-20261225015014087_2tmp"/>
+    <property name="sun.java.command" value="/mnt/c/Users/Olenika/Documents/GitHub/trailer_automation/java/target/surefire/surefirebooter-20261225030027303_3.jar /mnt/c/Users/Olenika/Documents/GitHub/trailer_automation/java/target/surefire 2026-12-25T03-00-26_902-jvmRun1 surefire-20261225030027303_1tmp surefire_0-20261225030027303_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="/mnt/c/Users/Olenika/Documents/GitHub/trailer_automation/java/target/test-classes:/mnt/c/Users/Olenika/Documents/GitHub/trailer_automation/java/target/classes:/home/olenika/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.17.2/jackson-databind-2.17.2.jar:/home/olenika/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.17.2/jackson-annotations-2.17.2.jar:/home/olenika/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.17.2/jackson-core-2.17.2.jar:/home/olenika/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.17.2/jackson-datatype-jsr310-2.17.2.jar:/home/olenika/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.2/junit-jupiter-5.10.2.jar:/home/olenika/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.2/junit-jupiter-api-5.10.2.jar:/home/olenika/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/olenika/.m2/repository/org/junit/platform/junit-platform-commons/1.10.2/junit-platform-commons-1.10.2.jar:/home/olenika/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/olenika/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.2/junit-jupiter-params-5.10.2.jar:/home/olenika/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.2/junit-jupiter-engine-5.10.2.jar:/home/olenika/.m2/repository/org/junit/platform/junit-platform-engine/1.10.2/junit-platform-engine-1.10.2.jar:"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -27,7 +27,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="/mnt/c/Users/Olenika/Documents/GitHub/trailer_automation/java/target/surefire/surefirebooter-20261225015014087_3.jar"/>
+    <property name="surefire.real.class.path" value="/mnt/c/Users/Olenika/Documents/GitHub/trailer_automation/java/target/surefire/surefirebooter-20261225030027303_3.jar"/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="17.0.21.1+2-1-26.04.1-Ubuntu"/>
     <property name="user.name" value="olenika"/>
@@ -52,48 +52,21 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="61.0"/>
   </properties>
-  <testcase name="mandatoryFailedBlocks" classname="com.trailer.core.policy.DefaultQualityGatePolicyTest" time="0.075"/>
-  <testcase name="optionalFailedDoesNotBlockButLowersScore" classname="com.trailer.core.policy.DefaultQualityGatePolicyTest" time="0.065">
-    <failure message="expected: &lt;0.5&gt; but was: &lt;0.0&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <0.5> but was: <0.0>
-	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
-	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
-	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
-	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:70)
-	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:65)
-	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:889)
-	at com.trailer.core.policy.DefaultQualityGatePolicyTest.optionalFailedDoesNotBlockButLowersScore(DefaultQualityGatePolicyTest.java:55)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-]]></failure>
+  <testcase name="mandatoryFailedBlocks" classname="com.trailer.core.policy.DefaultQualityGatePolicyTest" time="0.102">
+    <system-out><![CDATA[[DEBUG] mandatoryFailed=true weighted=0.0 totalW=1.0 score=0.0 -> GateResult.passed=false
+]]></system-out>
   </testcase>
-  <testcase name="unknownMetricThrows" classname="com.trailer.core.policy.DefaultQualityGatePolicyTest" time="0.004"/>
-  <testcase name="allMandatoryPassed" classname="com.trailer.core.policy.DefaultQualityGatePolicyTest" time="0.013">
-    <failure message="expected: &lt;1.0&gt; but was: &lt;0.3333&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <1.0> but was: <0.3333>
-	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
-	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
-	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
-	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:70)
-	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:65)
-	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:889)
-	at com.trailer.core.policy.DefaultQualityGatePolicyTest.allMandatoryPassed(DefaultQualityGatePolicyTest.java:34)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-]]></failure>
+  <testcase name="optionalFailedDoesNotBlockButLowersScore" classname="com.trailer.core.policy.DefaultQualityGatePolicyTest" time="0.006">
+    <system-out><![CDATA[[DEBUG] mandatoryFailed=false weighted=1.0 totalW=2.0 score=0.5 -> GateResult.passed=true
+]]></system-out>
   </testcase>
-  <testcase name="criteriaOfOtherStageAreIgnored" classname="com.trailer.core.policy.DefaultQualityGatePolicyTest" time="0.017">
-    <failure message="expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
-	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
-	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
-	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
-	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:31)
-	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:183)
-	at com.trailer.core.policy.DefaultQualityGatePolicyTest.criteriaOfOtherStageAreIgnored(DefaultQualityGatePolicyTest.java:64)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-]]></failure>
+  <testcase name="unknownMetricThrows" classname="com.trailer.core.policy.DefaultQualityGatePolicyTest" time="0.002"/>
+  <testcase name="allMandatoryPassed" classname="com.trailer.core.policy.DefaultQualityGatePolicyTest" time="0.01">
+    <system-out><![CDATA[[DEBUG] mandatoryFailed=false weighted=1.5 totalW=1.5 score=1.0 -> GateResult.passed=true
+]]></system-out>
+  </testcase>
+  <testcase name="criteriaOfOtherStageAreIgnored" classname="com.trailer.core.policy.DefaultQualityGatePolicyTest" time="0.004">
+    <system-out><![CDATA[[DEBUG] mandatoryFailed=false weighted=0.0 totalW=0.0 score=0.0 -> GateResult.passed=true
+]]></system-out>
   </testcase>
 </testsuite>

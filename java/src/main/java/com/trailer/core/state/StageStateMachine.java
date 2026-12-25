@@ -51,22 +51,14 @@ public class StageStateMachine {
         if (toStage == null) throw new IllegalArgumentException("toStage required");
         if (actorId == null || actorId.isBlank())
             throw new IllegalArgumentException("actorId required");
+        // Если проект уже на целевом этапе — идемпотентный no-op
+        if (project.getCurrentStage() == toStage) {
+            return PolicyResult.ok();
+        }
 
         StageCode from = project.getCurrentStage();
 
-        // 1. Проверка последовательности этапов: только +1
-        if (toStage.ordinal() != from.ordinal() + 1) {
-            return reject(project, from, toStage, actorId, actorRole, comment,
-                    "Invalid transition: " + from + " -> " + toStage);
-        }
-
-        // 2. Проверка роли
-        if (!roleMatrix.isAllowed(toStage, actorRole)) {
-            return reject(project, from, toStage, actorId, actorRole, comment,
-                    "Role " + actorRole + " not allowed to transition to " + toStage);
-        }
-
-        // 3. Идемпотентность: если такой APPROVE уже был — вернуть ok без повторной записи
+        // 1. Идемпотентность: если такой APPROVE уже был — вернуть ok без повторной записи
         String idempotencyKey = project.getId() + "|" + from + "|" + toStage
                 + "|" + actorId + "|APPROVE";
         StageTransition existing =
@@ -80,6 +72,18 @@ public class StageStateMachine {
             return PolicyResult.blocked(
                     "Idempotent transition exists, but project is on "
                             + project.getCurrentStage());
+        }
+
+        // 2. Проверка последовательности этапов: только +1
+        if (toStage.ordinal() != from.ordinal() + 1) {
+            return reject(project, from, toStage, actorId, actorRole, comment,
+                    "Invalid transition: " + from + " -> " + toStage);
+        }
+
+        // 3. Проверка роли
+        if (!roleMatrix.isAllowed(toStage, actorRole)) {
+            return reject(project, from, toStage, actorId, actorRole, comment,
+                    "Role " + actorRole + " not allowed to transition to " + toStage);
         }
 
         // 4. Проверка exitCriteria текущего этапа
