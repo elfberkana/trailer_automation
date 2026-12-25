@@ -52,8 +52,8 @@ class JavaBridge:
         self.cfg = config or BridgeConfig()
         if self.cfg.mode not in ("cli", "rest"):
             raise ValueError(f"Unknown mode: {self.cfg.mode}")
-        if self.cfg.mode == "cli":
-            self._resolve_jar()
+        #if self.cfg.mode == "cli":
+            #self._resolve_jar()
 
     # ------------------------------------------------------------------
     # Разрешение пути к jar

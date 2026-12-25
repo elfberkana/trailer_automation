@@ -1,6 +1,6 @@
 # Алгоритм 3: Расчёт готовности черновика
 
-from models import Draft, Scene
+from .models import Draft, Scene
 
 def compute_coverage(draft: Draft, scenes: list[Scene]) -> tuple[float, dict]:
     draft_assets = set(draft.asset_ids)

@@ -2,7 +2,7 @@
 
 from datetime import datetime
 from uuid import uuid4
-from models import QualityCriterion, QualityCheckResult
+from .models import QualityCriterion, QualityCheckResult
 
 def compute_metric(metric: str, version) -> float:
     """Пример формул. В реальном проекте — расширяемая таблица."""

@@ -1,12 +1,12 @@
 # Связка - замена алгоритма 4
 
 from datetime import datetime
-from models import Brief, Asset, Scene, Draft, TrailerVersion, PlatformSpec, QualityCriterion
-from brief_validator import validate_package
-from embargo_checker import check_embargo
-from coverage_calc import compute_coverage
-from platform_spec import build_delivery_packages
-from quality_gates import evaluate_gate
+from .models import Brief, Asset, Scene, Draft, TrailerVersion, PlatformSpec, QualityCriterion
+from .brief_validator import validate_package
+from .embargo_checker import check_embargo
+from .coverage_calc import compute_coverage
+from .platform_spec import build_delivery_packages
+from .quality_gates import evaluate_gate
 
 def run_stage_a1(brief, assets, scenes, restrictions, platform, now=None):
     now = now or datetime.utcnow()

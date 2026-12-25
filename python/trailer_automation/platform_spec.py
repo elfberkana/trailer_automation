@@ -1,6 +1,6 @@
 # Алгоритм 5: Проверка платформенных спецификаций и сборка пакета доставки
 
-from models import TrailerVersion, PlatformSpec, DeliveryPackage
+from .models import TrailerVersion, PlatformSpec, DeliveryPackage
 from uuid import uuid4
 
 def parse_ratio(s: str) -> float:

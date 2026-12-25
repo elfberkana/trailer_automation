@@ -260,8 +260,14 @@ public class Main {
         // Ожидаемый формат:
         // { versionId, projectId, kind, specs: {...}, platformSpec: {...} }
         Map<String, Object> specs = new HashMap<>();
-        req.path("specs").fields().forEachRemaining(e ->
-                specs.put(e.getKey(), e.getValue().asText()));
+        req.path("specs").fields().forEachRemaining(e -> {
+            JsonNode v = e.getValue();
+            if (v.isNumber()) {
+                specs.put(e.getKey(), v.numberValue());
+            } else {
+                specs.put(e.getKey(), v.asText());
+            }
+        });
 
         TrailerVersion version = new TrailerVersion(
                 req.path("projectId").asText(),

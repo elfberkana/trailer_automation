@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.trailer.core.domain.ContentRestrictionTest" time="0.138" tests="4" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.trailer.core.domain.ContentRestrictionTest" time="0.357" tests="4" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="17"/>
     <property name="sun.jnu.encoding" value="UTF-8"/>
@@ -11,7 +11,7 @@
     <property name="java.vm.specification.version" value="17"/>
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="sun.boot.library.path" value="/usr/lib/jvm/java-17-openjdk-amd64/lib"/>
-    <property name="sun.java.command" value="/mnt/c/Users/Olenika/Documents/GitHub/trailer_automation/java/target/surefire/surefirebooter-20261225031835111_3.jar /mnt/c/Users/Olenika/Documents/GitHub/trailer_automation/java/target/surefire 2026-12-25T03-18-34_721-jvmRun1 surefire-20261225031835111_1tmp surefire_0-20261225031835111_2tmp"/>
+    <property name="sun.java.command" value="/mnt/c/Users/Olenika/Documents/GitHub/trailer_automation/java/target/surefire/surefirebooter-20261225034625438_3.jar /mnt/c/Users/Olenika/Documents/GitHub/trailer_automation/java/target/surefire 2026-12-25T03-46-23_694-jvmRun1 surefire-20261225034625438_1tmp surefire_0-20261225034625438_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="/mnt/c/Users/Olenika/Documents/GitHub/trailer_automation/java/target/test-classes:/mnt/c/Users/Olenika/Documents/GitHub/trailer_automation/java/target/classes:/home/olenika/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.17.2/jackson-databind-2.17.2.jar:/home/olenika/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.17.2/jackson-annotations-2.17.2.jar:/home/olenika/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.17.2/jackson-core-2.17.2.jar:/home/olenika/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.17.2/jackson-datatype-jsr310-2.17.2.jar:/home/olenika/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.2/junit-jupiter-5.10.2.jar:/home/olenika/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.2/junit-jupiter-api-5.10.2.jar:/home/olenika/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/olenika/.m2/repository/org/junit/platform/junit-platform-commons/1.10.2/junit-platform-commons-1.10.2.jar:/home/olenika/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/olenika/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.2/junit-jupiter-params-5.10.2.jar:/home/olenika/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.2/junit-jupiter-engine-5.10.2.jar:/home/olenika/.m2/repository/org/junit/platform/junit-platform-engine/1.10.2/junit-platform-engine-1.10.2.jar:"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -26,7 +26,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="/mnt/c/Users/Olenika/Documents/GitHub/trailer_automation/java/target/surefire/surefirebooter-20261225031835111_3.jar"/>
+    <property name="surefire.real.class.path" value="/mnt/c/Users/Olenika/Documents/GitHub/trailer_automation/java/target/surefire/surefirebooter-20261225034625438_3.jar"/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="17.0.21.1+2-1-26.04.1-Ubuntu"/>
     <property name="user.name" value="olenika"/>
@@ -51,8 +51,8 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="61.0"/>
   </properties>
-  <testcase name="activeWithinWindowAndPlatform" classname="com.trailer.core.domain.ContentRestrictionTest" time="0.08"/>
-  <testcase name="emptyAllowedPlatformsMeansAllPlatforms" classname="com.trailer.core.domain.ContentRestrictionTest" time="0.006"/>
-  <testcase name="inactiveOutsideWindow" classname="com.trailer.core.domain.ContentRestrictionTest" time="0.002"/>
+  <testcase name="activeWithinWindowAndPlatform" classname="com.trailer.core.domain.ContentRestrictionTest" time="0.243"/>
+  <testcase name="emptyAllowedPlatformsMeansAllPlatforms" classname="com.trailer.core.domain.ContentRestrictionTest" time="0.002"/>
+  <testcase name="inactiveOutsideWindow" classname="com.trailer.core.domain.ContentRestrictionTest" time="0.012"/>
   <testcase name="inactiveForOtherPlatform" classname="com.trailer.core.domain.ContentRestrictionTest" time="0.002"/>
 </testsuite>

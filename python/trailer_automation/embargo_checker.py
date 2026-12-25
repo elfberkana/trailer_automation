@@ -2,7 +2,7 @@
 
 from datetime import datetime
 from typing import Iterable
-from models import Asset, ContentRestriction
+from .models import Asset, ContentRestriction
 
 def is_restriction_active(r: ContentRestriction, platform: str, date: datetime) -> bool:
     if r.visible_from and date < r.visible_from:
